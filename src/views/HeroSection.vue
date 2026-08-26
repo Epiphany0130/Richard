@@ -42,6 +42,14 @@
             <polyline points="12 5 19 12 12 19"/>
           </svg>
         </a>
+        <router-link to="/coleman" class="hero__btn hero__btn--secret">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/>
+            <polyline points="10 17 15 12 10 7"/>
+            <line x1="15" y1="12" x2="3" y2="12"/>
+          </svg>
+          别点我
+        </router-link>
       </div>
     </div>
 
@@ -202,6 +210,25 @@ import TypewriterText from '../components/TypewriterText.vue'
 .hero__btn--secondary:hover {
   border-color: var(--text-primary);
   transform: translateY(-2px);
+}
+
+.hero__btn--secret {
+  border: 1.5px dashed rgba(239, 68, 68, 0.5);
+  color: rgba(239, 68, 68, 0.8);
+  font-size: 14px;
+  animation: secret-pulse 2s ease-in-out infinite;
+}
+
+.hero__btn--secret:hover {
+  border-color: rgba(239, 68, 68, 0.8);
+  color: rgba(239, 68, 68, 1);
+  transform: translateY(-2px);
+  box-shadow: 0 0 20px rgba(239, 68, 68, 0.15);
+}
+
+@keyframes secret-pulse {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 1; }
 }
 
 .hero__scroll {

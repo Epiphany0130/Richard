@@ -23,6 +23,9 @@
       </template>
     </main>
 
+    <TerminalButton :active="showTerminal" @toggle="showTerminal = !showTerminal" />
+    <Terminal :visible="showTerminal" @close="showTerminal = false" />
+
     <footer class="footer">
       <p class="footer__text">
         Built with Vue 3 &amp; lots of
@@ -35,14 +38,14 @@
           href="https://beian.mps.gov.cn/#/query/webSearch?code=11010102000001"
           target="_blank"
           rel="noopener noreferrer"
-        >鲁ICP备2026039138号-1</a>
+        >鲁公网安备37070002001228号</a>
         <span class="footer__icp-sep"></span>
         <a
           class="footer__icp-link"
           href="https://beian.miit.gov.cn/#/Integrated/index"
           target="_blank"
           rel="noopener noreferrer"
-        >公安备案待审核通过</a>
+        >鲁ICP备2026039138号-1</a>
       </p>
     </footer>
   </div>
@@ -54,9 +57,12 @@ import HeroSection from './views/HeroSection.vue'
 import AboutSection from './views/AboutSection.vue'
 import ToolsSection from './views/ToolsSection.vue'
 import ContactSection from './views/ContactSection.vue'
+import Terminal from './components/Terminal.vue'
+import TerminalButton from './components/TerminalButton.vue'
 
 const currentYear = computed(() => new Date().getFullYear())
 const isScrolled = ref(false)
+const showTerminal = ref(false)
 
 const navLinks = [
   { label: 'About', href: '#xqabout' },

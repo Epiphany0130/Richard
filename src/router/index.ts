@@ -6,6 +6,11 @@ const routes = [
     name: 'all-tools',
     component: () => import('../views/AllToolsPage.vue'),
   },
+  {
+    path: '/coleman',
+    name: 'coleman',
+    component: () => import('../views/ColemanPage.vue'),
+  },
 ]
 
 const router = createRouter({

@@ -1,34 +1,58 @@
 [
   {
-    "name": "PromptBench Lite",
-    "description": "轻量级 Prompt 评测工具，支持多模型对比评测，离线运行，帮助开发者快速验证 Prompt 质量。",
-    "github": "https://github.com/yourname/promptbench-lite",
-    "docs": "https://github.com/yourname/promptbench-lite#readme",
-    "tags": ["Python", "CLI", "AI"],
-    "icon": "terminal"
-  },
-  {
-    "name": "NeedLens",
-    "description": "小开发者的业务逻辑分析服务，提交方向后自动生成需求验证报告、市场分析和 MVP 建议。",
-    "github": "https://github.com/yourname/needlens",
-    "docs": "https://xustalis.site/Needlen/",
-    "tags": ["Vue", "AI", "SaaS"],
+    "name": "LUMEN —— 科创空间云端素材库",
+    "description": "AI 驱动的视觉资产管理平台，从入库到管理全链路 AI 集成，已在院级组织内应用",
+    "url": "https://richardgu.xyz/visual-assets/",
+    "tags": ["SpringBoot", "腾讯云 COS", "数据万象"],
     "icon": "search"
   },
   {
-    "name": "AI Doc Generator",
-    "description": "基于 LLM 的自动文档生成器，输入代码仓库即可生成完整的 API 文档和使用指南。",
-    "github": "https://github.com/yourname/ai-doc-gen",
-    "docs": "https://github.com/yourname/ai-doc-gen#readme",
-    "tags": ["TypeScript", "LLM", "Docs"],
+    "name": "WFIT 工程学分审核系统",
+    "description": "用于学校工程学分信息收集，打通学生、班主任、学院、学生处全流程，已接入校级智慧平台系统，闭源，不可访问",
+    "url": "",
+    "tags": ["SpringBoot", "腾讯云服务", "Redis"],
+    "icon": "git-pull-request"
+  },
+  {
+    "name": "八股刷题系统",
+    "description": "用于八股刷题与学习，接入 AI 实现回答分析与引导学习，院级学生组织内小范围使用",
+    "url": "https://richardgu.xyz/eightleggedessay",
+    "tags": ["AI", "Vue3", "SpringBoot"],
+    "icon": "terminal"
+  },
+  {
+    "name": "期末刷题系统",
+    "description": "刷题考试系统，用于复习期末题库，高效准备期末考试，已在班级内投入使用",
+    "url": "",
+    "tags": ["Java", "SpringBoot", "Vue3"],
     "icon": "file-text"
   },
   {
-    "name": "Code Review Bot",
-    "description": "AI 驱动的代码审查机器人，集成 GitHub Actions，自动分析 PR 并给出改进建议。",
-    "github": "https://github.com/yourname/code-review-bot",
-    "docs": "https://github.com/yourname/code-review-bot#readme",
-    "tags": ["Go", "GitHub Actions", "AI"],
+    "name": "today-do-what",
+    "description": "告诉你今天做什么的 skills，接入 openclaw 可以作为你的专属学习 mentor",
+    "url": "https://github.com/Epiphany0130/today-do-what",
+    "tags": ["Skills", "Markdown", "OpenClaw"],
+    "icon": "search"
+  },
+  {
+    "name": "Richard 个人主页",
+    "description": "就是你当前看到的网站",
+    "url": "https://richardgu.xyz",
+    "tags": ["个人主页", "Vue3", "Vibe Coding"],
     "icon": "git-pull-request"
+  },
+  {
+    "name": "时间计算器",
+    "description": "六十进制加减法计算器，方便计算多个时间相加减的结果，实用小工具",
+    "url": "",
+    "tags": ["小工具", "六十进制", "Vibe Coding"],
+    "icon": "terminal"
+  },
+  {
+    "name": "SpringBoot3 启动模板",
+    "description": "项目启动模板，没有预设代码，只集成了 Knife4j 和 Hutool",
+    "url": "https://github.com/Epiphany0130/Boot3Demo",
+    "tags": ["Java", "SpringBoot", "模板"],
+    "icon": "file-text"
   }
 ]

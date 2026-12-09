@@ -13,7 +13,7 @@
           </div>
           <div class="about__text">
             <p>
-              我是好人！专注于<span class="highlight">后端技术</span>，也专注于<span class="highlight">春考专业培训</span>。
+              我是好人！专注于<span class="highlight">AI 全栈开发</span>，也专注于<span class="highlight">春考专业培训</span>。
             </p>
             <p>
               我关注<span class="highlight">可维护性</span>与<span class="highlight">清晰边界</span>。
@@ -71,18 +71,21 @@ const skillCategories = [
   {
     name: 'Frameworks',
     skills: [
-      { name: 'Spring Boot', color: '#34d399' },
+      { name: 'Spring Boot 3', color: '#34d399' },
       { name: 'MyBatis-Plus', color: '#34d399' },
-      { name: 'Vue.js', color: '#34d399' },
-      { name: 'Node.js', color: '#34d399' },
-      { name: 'Ant Design', color: '#38bdf8' },
+      { name: 'Vue 3', color: '#34d399' },
+      { name: 'Sa-Token', color: '#38bdf8' },
+      { name: 'Redisson', color: '#38bdf8' },
+      { name: 'WebSocket', color: '#38bdf8' },
     ],
   },
   {
-    name: 'Databases',
+    name: 'Databases & Cache',
     skills: [
       { name: 'MySQL', color: '#38bdf8' },
       { name: 'Redis', color: '#f472b6' },
+      { name: 'PGvector', color: '#38bdf8' },
+      { name: 'Caffeine', color: '#fbbf24' },
     ],
   },
   {
@@ -90,22 +93,25 @@ const skillCategories = [
     skills: [
       { name: 'Spring AI', color: '#a78bfa' },
       { name: 'LangChain4j', color: '#a78bfa' },
-      { name: 'MCP', color: '#a78bfa' },
       { name: 'RAG', color: '#a78bfa' },
       { name: 'Agent', color: '#a78bfa' },
+      { name: 'MCP', color: '#a78bfa' },
+      { name: 'Tool Calling', color: '#a78bfa' },
+      { name: 'SSE', color: '#a78bfa' },
       { name: 'Prompt Engineering', color: '#a78bfa' },
     ],
   },
   {
-    name: 'Tools',
+    name: 'Tools & AI Engineering',
     skills: [
-      { name: 'Git', color: '#f97316' },
-      { name: 'Maven', color: '#ef4444' },
-      { name: 'IDEA', color: '#a78bfa' },
-      { name: 'Cursor', color: '#38bdf8' },
       { name: 'Claude Code', color: '#fbbf24' },
-      { name: 'Apifox', color: '#f97316' },
-      { name: 'Navicat', color: '#38bdf8' },
+      { name: 'Codex', color: '#38bdf8' },
+      { name: 'OpenSpec', color: '#a78bfa' },
+      { name: 'Superpowers', color: '#a78bfa' },
+      { name: 'Vibe Coding', color: '#34d399' },
+      { name: 'SDD', color: '#34d399' },
+      { name: 'Git', color: '#f97316' },
+      { name: 'IDEA', color: '#a78bfa' },
     ],
   },
 ]

@@ -21,7 +21,7 @@
       </p>
 
       <p class="hero__desc">
-        Java 后端开发，专注 Spring Boot 生态与 AI 应用落地。<br />
+        AI 全栈开发，专注 Spring Boot 生态与 AI 应用落地。<br />
         关注可维护性与清晰边界，本站沉淀项目与技术实践。
       </p>
 

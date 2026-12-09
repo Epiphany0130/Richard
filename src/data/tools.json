@@ -14,6 +14,13 @@
     "icon": "git-pull-request"
   },
   {
+    "name": "计算机 Agent 助教",
+    "description": "用于学生课后对所学知识点进行提问，教师端通过提问数据查看学生人物画像及知识点薄弱项，已接入院级智慧平台系统，闭源，不可访问",
+    "url": "",
+    "tags": ["SpringAI", "PGvector", "SSEEmitter"],
+    "icon": "file-text"
+  },
+  {
     "name": "八股刷题系统",
     "description": "用于八股刷题与学习，接入 AI 实现回答分析与引导学习，院级学生组织内小范围使用",
     "url": "https://richardgu.xyz/eightleggedessay",
@@ -44,7 +51,7 @@
   {
     "name": "时间计算器",
     "description": "六十进制加减法计算器，方便计算多个时间相加减的结果，实用小工具",
-    "url": "",
+    "url": "https://richardgu.xyz/time",
     "tags": ["小工具", "六十进制", "Vibe Coding"],
     "icon": "terminal"
   },
